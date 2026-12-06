@@ -107,6 +107,7 @@
 .rsvpNotice { border-top: 1px solid #ded5c4; padding-top: 22px; margin-top: 22px; font-size: 11px; line-height: 1.8; color: var(--muted); }
 .rsvpNotice p + p { margin-top: 12px; font-size: 10px; }
 .whatsappContact { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; margin-top: 10px; padding: 10px 20px; min-height: 44px; border: 1px solid #b9cbbf; border-radius: 12px; background: #edf4ef; color: #355744; text-decoration: none; }
+.whatsappContacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .whatsappContact strong { font-size: 18px; letter-spacing: 1px; }
 .whatsappContact span { font-size: 11px; }
 .whatsappContact:hover { background: #e0ece3; }

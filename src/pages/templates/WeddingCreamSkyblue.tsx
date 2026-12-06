@@ -236,7 +236,14 @@ export default function WeddingCreamSkyblue() {
               <a className={styles.primaryButton} href={data.rsvpUrl} target="_blank" rel="noopener noreferrer" aria-describedby="forms-nota">Confirmar asistencia <ArrowUpRight size={16} /></a>
               <p id="forms-nota" className={styles.formsNote}>Google Forms · Se abre en una nueva pestaña</p>
               <p className={styles.deadline}>Fecha límite para confirmar: 30 de diciembre de 2026</p>
-              <div className={styles.rsvpNotice}><p>En caso de no poder asistir, favor de avisar con un mes de anticipación.</p><p>Contacto por WhatsApp para confirmaciones:</p><a className={styles.whatsappContact} href="https://wa.me/527474998811" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp al 747 499 8811"><strong>747 499 8811</strong><span>Enviar mensaje por WhatsApp ↗</span></a></div>
+              <div className={styles.rsvpNotice}>
+                <p>En caso de no poder asistir, favor de avisar con un mes de anticipación.</p>
+                <p>Contactos por WhatsApp para confirmaciones:</p>
+                <div className={styles.whatsappContacts}>
+                  <a className={styles.whatsappContact} href="https://wa.me/527571260057" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp a la novia al 757 126 0057"><span>Novia</span><strong>757 126 0057</strong><span>Enviar mensaje por WhatsApp ↗</span></a>
+                  <a className={styles.whatsappContact} href="https://wa.me/527474998811" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp al 747 499 8811"><span>Contacto para confirmaciones</span><strong>747 499 8811</strong><span>Enviar mensaje por WhatsApp ↗</span></a>
+                </div>
+              </div>
             </div>
           </section>
 
