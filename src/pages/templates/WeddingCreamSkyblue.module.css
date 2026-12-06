@@ -106,6 +106,11 @@
 .page .deadline { font-size: 12px; color: #596d65; }
 .rsvpNotice { border-top: 1px solid #ded5c4; padding-top: 22px; margin-top: 22px; font-size: 11px; line-height: 1.8; color: var(--muted); }
 .rsvpNotice p + p { margin-top: 12px; font-size: 10px; }
+.whatsappContact { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; margin-top: 10px; padding: 10px 20px; min-height: 44px; border: 1px solid #b9cbbf; border-radius: 12px; background: #edf4ef; color: #355744; text-decoration: none; }
+.whatsappContact strong { font-size: 18px; letter-spacing: 1px; }
+.whatsappContact span { font-size: 11px; }
+.whatsappContact:hover { background: #e0ece3; }
+.whatsappContact:focus-visible { outline: 2px solid #355744; outline-offset: 4px; }
 .closing { display: grid; grid-template-columns: 1fr 1fr; align-items: center; max-width: 1240px; padding: 25px 64px 90px; gap: 65px; margin: auto; }
 .closing figure { padding: 10px; border: 1px solid #c7b99e; }
 .closing img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 34% 58%; }
