@@ -230,12 +230,12 @@ export default function WeddingCreamSkyblue() {
             <div className={styles.rsvpCard} data-reveal>
               <span className={styles.sectionNumber}>V / TE ESPERAMOS</span>
               <h2 id="confirmacion-titulo">Nos haría muy felices<br /><em>contar contigo.</em></h2>
-              <p className={styles.pass}>Pase válido para 2 personas</p>
+              <p className={styles.pass}>Pase válido para una persona</p>
               <p>{data.confirmationMessage}</p>
-              <p className={styles.rsvpDetails}>Indica si asistirán 1 o 2 personas y comparte un mensaje para los novios.</p>
+              <p className={styles.rsvpDetails}>Si deseas llevar a una persona extra, deberás informar a los novios.</p>
               <a className={styles.primaryButton} href={data.rsvpUrl} target="_blank" rel="noopener noreferrer" aria-describedby="forms-nota">Confirmar asistencia <ArrowUpRight size={16} /></a>
               <p id="forms-nota" className={styles.formsNote}>Google Forms · Se abre en una nueva pestaña</p>
-              <p className={styles.deadline}>Fecha límite para confirmar: octubre de 2026</p>
+              <p className={styles.deadline}>Fecha límite para confirmar: 30 de diciembre de 2026</p>
               <div className={styles.rsvpNotice}><p>En caso de no poder asistir, favor de avisar con un mes de anticipación.</p><p>Números de contacto de los novios: por confirmar.</p></div>
             </div>
           </section>
