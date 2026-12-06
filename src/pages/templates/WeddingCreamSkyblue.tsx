@@ -236,7 +236,7 @@ export default function WeddingCreamSkyblue() {
               <a className={styles.primaryButton} href={data.rsvpUrl} target="_blank" rel="noopener noreferrer" aria-describedby="forms-nota">Confirmar asistencia <ArrowUpRight size={16} /></a>
               <p id="forms-nota" className={styles.formsNote}>Google Forms · Se abre en una nueva pestaña</p>
               <p className={styles.deadline}>Fecha límite para confirmar: 30 de diciembre de 2026</p>
-              <div className={styles.rsvpNotice}><p>En caso de no poder asistir, favor de avisar con un mes de anticipación.</p><p>Números de contacto de los novios: por confirmar.</p></div>
+              <div className={styles.rsvpNotice}><p>En caso de no poder asistir, favor de avisar con un mes de anticipación.</p><p>Contacto para confirmaciones: <a href="tel:+527474998811">747 499 8811</a></p></div>
             </div>
           </section>
 
