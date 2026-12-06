@@ -238,10 +238,10 @@ export default function WeddingCreamSkyblue() {
               <p className={styles.deadline}>Fecha límite para confirmar: 30 de diciembre de 2026</p>
               <div className={styles.rsvpNotice}>
                 <p>En caso de no poder asistir, favor de avisar con un mes de anticipación.</p>
-                <p>Contactos por WhatsApp para confirmaciones:</p>
+                <p>Contactos para confirmaciones por WhatsApp:</p>
                 <div className={styles.whatsappContacts}>
-                  <a className={styles.whatsappContact} href="https://wa.me/527571260057" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp a la novia al 757 126 0057"><span>Novia</span><strong>757 126 0057</strong><span>Enviar mensaje por WhatsApp ↗</span></a>
-                  <a className={styles.whatsappContact} href="https://wa.me/527474998811" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp al 747 499 8811"><span>Contacto para confirmaciones</span><strong>747 499 8811</strong><span>Enviar mensaje por WhatsApp ↗</span></a>
+                  <a className={styles.whatsappContact} href="https://wa.me/527571260057" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp a la novia Ayde al 757 126 0057"><span>Novia · Ayde</span><strong>757 126 0057</strong><span>Enviar mensaje por WhatsApp ↗</span></a>
+                  <a className={styles.whatsappContact} href="https://wa.me/527474998811" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp al novio Octavio al 747 499 8811"><span>Novio · Octavio</span><strong>747 499 8811</strong><span>Enviar mensaje por WhatsApp ↗</span></a>
                 </div>
               </div>
             </div>
