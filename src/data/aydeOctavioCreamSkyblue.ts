@@ -4,7 +4,7 @@ import { BODA_AYDE_OCTAVIO } from "./demoInvitations";
 export const AYDE_OCTAVIO_CREAM_SKYBLUE = {
   customMessage: BODA_AYDE_OCTAVIO.customMessage,
   parents: BODA_AYDE_OCTAVIO.parents,
-  heroVerse: "Mas valen dos que uno,\nporque obtienen más fruto de\nsu esfuerzo…Uno solo puede\nser vencido, pero dos puedes\nresistir. ¡La cuerda de tres\nhilos no se rompe tan\nfácilmente!",
+  heroVerse: "Más valen dos que uno,\nporque obtienen más fruto de\nsu esfuerzo…Uno solo puede\nser vencido, pero dos pueden\nresistir. ¡La cuerda de tres\nhilos no se rompe tan\nfácilmente!",
   brideMother: "Francisca Enrique Díaz",
   confirmationMessage: "Este día es muy importante para nosotros y cada detalle en su organización se hace con el corazón y con mucho esfuerzo, por ello pedimos que nos confirmes tu asistencia, así mismo nos informes si no podrás acompañarnos.",
   gifts: {
